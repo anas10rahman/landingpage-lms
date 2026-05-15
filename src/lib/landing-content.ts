@@ -26,7 +26,7 @@ export type ExternalLink = {
 
 export const externalLinks = {
   lms: {
-    href: "https://lms-platform-belajar-nine.vercel.app/login",
+    href: "https://lms.platformbelajar.my.id/login",
     label: "Daftar & Belajar Sekarang"
   },
   transparency: {
